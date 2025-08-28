@@ -21,7 +21,7 @@ function App() {
     return(
         <>
             <h1>商品資訊</h1>
-            <h2>總價:{total.toLocaleString()}</h2>
+            
             <table class="pure-table pure-table-bordered">
                 <thead>
                     <tr>
@@ -42,7 +42,11 @@ function App() {
                         ))
                     }
                 </tbody>
-
+                    <tfoot>
+                        <tr style ={{backgroundColor:'#CCCCCC'}}>
+                            <td colSpan="5" align="right">總價:</td><td>{total.toLocaleString()}</td>
+                        </tr>
+                    </tfoot>
             </table>
         </>
     )
